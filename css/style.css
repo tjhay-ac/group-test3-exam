@@ -1,0 +1,417 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: rgb(85, 85, 85);
+}
+
+/* NAVBAR */
+
+header{
+    /* background:#f7b3b3; */
+    padding:15px 40px;
+}
+.navi {
+    background-color: #0f172a;
+    position: sticky;
+    top:0;
+}
+
+.cars-btn{
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:#fff;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+}
+
+nav ul li{
+    margin-left:20px;
+}
+
+nav ul li a{
+    color:#fdfafa;
+    text-decoration:none;
+    
+}
+nav ul li a:hover{
+   color: #555;
+}
+
+/* HERO */
+
+.hero{
+    height: 100vh;
+    background:url("https://images.unsplash.com/photo-1508974239320-0a029497e820?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D") center/cover;
+    text-align:center;
+    color:#f4edef;
+    display: flex;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    justify-content:center;
+    align-items:center;
+    
+}
+.hero a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+
+
+
+.hero h2{
+    font-size:50px;
+}
+
+.hero p{
+    margin:15px 0;
+}
+
+.hero button{
+    padding:10px 20px;
+    border:none;
+    background:#ff3c00;
+    color:white;
+    cursor:pointer;
+}
+
+/* CARS */
+
+.cars{
+    padding:60px 40px;
+    text-align:center;
+    
+}
+
+.cars h2 {
+    color: #ffffff;
+}
+
+
+.car-container{
+    margin-top:30px;
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.car-card{
+    background:white;
+    width:300px;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 5px 10px rgba(0,0,0,0.1);
+   
+}
+.car-card:hover{
+    transform: scale(1.05);
+}
+
+.car-card img{
+    width:100%;
+}
+
+.car-card h3{
+    margin:10px;
+    
+}
+
+.car-card p{
+    margin:10px;
+    color:#555;
+    
+}
+.car-card a {
+    text-decoration: none;
+    color: #090104;
+}
+
+/* ABOUT */
+
+.about{
+    padding:60px 40px;
+    text-align:center;
+    background:white;
+}
+
+/* CONTACT */
+
+.contact{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.contact form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+
+.contact input,
+.contact textarea{
+    margin:10px 0;
+    padding:10px;
+}
+
+.contact button{
+    padding:10px;
+    border:none;
+    background:#111;
+    color:white;
+    width:500px;
+}
+
+/* FOOTER */
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top: 200px;
+}
+
+
+
+.cars_section {
+text-align: center;
+}
+
+
+.cars_section {
+    
+    display: flex;
+    justify-content: center;
+    padding-bottom: 20px;
+}
+.cars_section button
+ {
+    background-color: #090104;
+    color: #f6f2f2;
+    padding: 12px 30px;
+    border-radius: 5px;
+    cursor: 5px;
+    font-size: 1rem;
+    transition: 0.3s ease-in-out;
+    text-decoration: none;
+    
+}
+.cars_section a {
+    text-decoration: none;
+    color: #f4edef;
+}
+.body2 {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1b2437;
+    color: white;
+}
+
+/* Section Layout */
+.highlight {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    padding: 60px 20px;
+    gap: 40px;
+}
+
+/* Image */
+.highlight img {
+    width: 100%;
+    max-width: 500px;
+    border-radius: 15px;
+    transition: 0.4s;
+}
+
+.highlight img:hover {
+    transform: scale(1.05);
+}
+
+/* Text Content */
+.content {
+    max-width: 500px;
+}
+
+.content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+}
+
+.content p {
+    color: #94a3b8;
+    margin-bottom: 20px;
+    line-height: 1.6;
+}
+
+.price {
+    font-size: 1.5rem;
+    color: #38bdf8;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+/* Button */
+
+
+/* Responsive */
+@media (max-width: 480px) {
+    .content h1 {
+        font-size: 2rem;
+    }
+}
+
+.about {
+  padding: 60px 20px;
+  background: rgb(85, 85, 85);
+  margin-bottom: 100px;
+  margin-top:100px;
+}
+
+
+.about-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap; 
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #181616;
+}
+
+.about-text p {
+  font-size: 16px;
+  color: #efeaea;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #007BFF;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+.about-image {
+  flex: 1;
+  text-align: center;
+}
+
+.about-image img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+
+
+
+    .body2, .html2{
+      height: 100%;
+    }
+
+    .hero2 {
+      height: 100vh;
+      background: url('https://i.pinimg.com/1200x/79/d3/d9/79d3d9b185bd8fb798a37535465f1b4f.jpg') no-repeat center/cover;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* dark overlay */
+    .hero2::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.6);
+    }
+
+    .content2 {
+      position: relative;
+      color: white;
+      text-align: center;
+      max-width: 600px;
+      padding: 20px;
+    }
+
+    .content2 h1 {
+      font-size: 40px;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+    }
+
+    .content2 p {
+      font-size: 18px;
+      line-height: 1.6;
+    }
+
+    .btn-success {
+      margin-top: 25px;
+      display: inline-block;
+      padding: 12px 25px;
+      background: #e63946;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: 0.3s;
+    }
+
+    .btn-success:hover {
+      background: #c1121f;
+    }
+
+    /* concern */
+    .concern {
+        
+        text-align: center;
+        padding-top: 150px;
+        
+    }
+    .concern h2 {
+        color: #0c0707;
+    }
+    .concern p {
+        padding-bottom: 30px;
+        color: #ffffff;
+
+    }
